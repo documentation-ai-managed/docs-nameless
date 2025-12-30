@@ -1,0 +1,129 @@
+---
+title: Quickstart Guide
+description: Get started with Nameless by setting up your account and creating your first documentation space in just a few minutes.
+---
+
+## Prerequisites
+
+Before you begin, ensure you have:
+
+<Callout kind="info">
+
+- A modern web browser like Chrome, Firefox, or Safari
+- An email address for account verification
+- Optional: A Google account for faster signup
+
+</Callout>
+
+Nameless requires no downloads or installations. Everything runs in your browser.
+
+## Sign Up for Your Account
+
+Visit [https://app.nameless.com/signup](https://app.nameless.com/signup) to create your free account.
+
+<Tabs>
+  <Tab title="Email" icon="mail">
+    Enter your email and create a strong password. Nameless sends a verification link immediately.
+  </Tab>
+  <Tab title="Google" icon="google">
+    Click "Sign up with Google" for one-click authentication.
+  </Tab>
+</Tabs>
+
+Verify your email to unlock full access. This takes under 1 minute.
+
+## Tour the Dashboard
+
+After login, you land on the main dashboard at [https://app.nameless.com/dashboard](https://app.nameless.com/dashboard).
+
+<Columns cols={3}>
+  <Card title="Spaces" icon="folder" href="/docs/spaces">
+    Manage your documentation spaces here.
+  </Card>
+  <Card title="Documents" icon="file-text" href="/docs/documents">
+    Create and edit docs across projects.
+  </Card>
+  <Card title="Settings" icon="settings" href="/docs/settings">
+    Customize themes and integrations.
+  </Card>
+</Columns>
+
+The dashboard provides quick actions and recent activity at a glance.
+
+## Create Your First Documentation Space
+
+Follow these steps to set up a space for your project docs.
+
+<Steps>
+  <Step title="Navigate to Spaces" icon="folder-open">
+    Click the "New Space" button in the top-right corner of the dashboard.
+  </Step>
+  <Step title="Configure Space" icon="settings">
+    Enter a name like "My Project Docs" and select a brand color, such as `#3B82F6`.
+  </Step>
+  <Step title="Publish Space" icon="globe">
+    Click "Create Space". Your new space is live at a unique URL like `https://docs.nameless.com/my-project-docs`.
+  </Step>
+</Steps>
+
+## Add Your First Document
+
+Spaces start empty. Add a document to begin organizing content.
+
+<Steps>
+  <Step title="New Document" icon="plus">
+    In your space, click "New Document" and choose "Blank MDX".
+  </Step>
+  <Step title="Edit Content" icon="edit-3">
+    Use the built-in editor to add frontmatter and body content.
+  </Step>
+  <Step title="Preview and Publish" icon="eye">
+    Preview changes live, then hit "Publish" to make it public.
+  </Step>
+</Steps>
+
+Here's a complete example for your first document:
+
+````jsx
+<CodeGroup tabs="MDX,YAML">
+```mdx
+---
+title: Welcome to My Docs
+description: Your project documentation starts here.
+---
+
+## Introduction
+
+Welcome! This is your first document in Nameless.
+```
+```yaml
+---
+title: Welcome to My Docs
+description: Your project documentation starts here.
+---
+```
+</CodeGroup>
+````
+
+## Next Steps
+
+<Callout kind="tip">
+
+Explore advanced features like custom domains, API integrations, and team collaboration.
+
+</Callout>
+
+<Columns cols={2}>
+  <Card title="Customization" icon="palette" href="/docs/customization">
+    Learn to theme your docs.
+  </Card>
+  <Card title="Integrations" icon="plug" href="/docs/integrations">
+    Connect GitHub and more.
+  </Card>
+  <Card title="Collaboration" icon="users" href="/docs/collaboration">
+    Invite team members.
+  </Card>
+  <Card title="API Reference" icon="api" href="/docs/api">
+    Automate with our API.
+  </Card>
+</Columns>

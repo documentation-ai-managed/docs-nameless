@@ -1,0 +1,130 @@
+---
+title: Changelog
+description: Stay updated with the latest releases, new features, and improvements in Nameless.
+---
+
+## Recent Releases
+
+Check the latest version history below. You receive automatic notifications for major releases through your dashboard at `https://dashboard.example.com`.
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "bugfix"]}>
+
+## New Features
+
+- Added real-time collaboration editing for documentation pages
+- Introduced webhook support for custom integrations with `https://your-webhook-url.com/webhook`
+- New search filters by tags and date ranges
+
+## Bug Fixes
+
+- Fixed rendering issues with nested `{components}` in MDX files
+- Resolved authentication errors when using `YOUR_API_KEY` in browser environments
+- Improved stability for large documentation sites (>500 pages)
+
+## Improvements
+
+- Faster page load times by `<25%` through optimized asset delivery
+- Enhanced mobile responsiveness for all documentation themes
+
+</Update>
+
+<Update label="2024-09-20" description="v1.1.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Custom brand color support (set yours to `#3B82F6` in settings)
+- Integrated analytics dashboard at `https://dashboard.example.com/analytics`
+- Bulk export documentation to PDF or Markdown
+
+## Improvements
+
+- Better syntax highlighting for 20+ languages in code blocks
+- Streamlined navigation with auto-generated sidebars
+
+</Update>
+
+<Update label="2024-08-10" description="v1.0.0" tags={["feature", "breaking"]}>
+
+## Initial Release
+
+- Core documentation management with unlimited pages
+- Full MDX support including custom `{components}`
+- Authentication via API keys at `https://auth.example.com`
+
+## Breaking Changes
+
+- Updated default API endpoint to `https://api.example.com/v1`
+
+</Update>
+
+<Callout kind="tip">
+  Enable auto-updates in your project settings to stay current. Visit [your dashboard](https://dashboard.example.com/settings) to configure.
+</Callout>
+
+## Upgrade Instructions
+
+Follow these steps to upgrade Nameless to the latest version.
+
+<Steps>
+  <Step title="Backup Your Data" icon="database">
+
+    Create a full backup before proceeding.
+
+````bash
+# Using the CLI
+nameless backup --project your-project-id --output ./backup.tar.gz
+````
+
+  </Step>
+  <Step title="Install Latest Version" icon="download">
+
+    Use your preferred package manager.
+
+    <CodeGroup tabs="npm,yarn">
+````bash
+npm install nameless@latest
+````
+````bash
+yarn add nameless@latest
+````
+    </CodeGroup>
+
+  </Step>
+  <Step title="Run Migrations" icon="settings">
+
+    Apply database changes.
+
+````bash
+nameless migrate --env production
+````
+
+  </Step>
+  <Step title="Verify Installation" icon="check-circle">
+
+    Test your site at `https://docs.example.com`.
+
+  </Step>
+</Steps>
+
+## Upcoming Changes
+
+Preview what's coming next. Provide feedback via GitHub.
+
+<Columns cols={2}>
+  <Card title="v1.3.0" icon="zap" href="https://github.com/example/nameless/issues">
+    AI-powered content suggestions and auto-tagging.
+  </Card>
+  <Card title="v1.4.0" icon="shield" href="https://github.com/example/nameless/discussions">
+    Advanced role-based access control (RBAC).
+  </Card>
+</Columns>
+
+<Expandable title="Detailed Migration Guide" default-open="false">
+
+For complex setups, review these additional steps:
+
+1. Update your `{config.json}` with new webhook URLs.
+2. Regenerate static assets: `nameless build --production`.
+3. Monitor logs for deprecation warnings.
+
+</Expandable>

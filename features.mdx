@@ -1,0 +1,137 @@
+---
+title: Core Features
+description: Explore the essential features of Nameless that help you organize, collaborate, and maintain project documentation seamlessly.
+---
+
+## Overview
+
+Nameless provides powerful tools to manage your project documentation. You create organized spaces, collaborate with teams, track changes, and find content quickly. These core features streamline your workflow from initial setup to ongoing maintenance.
+
+<Columns cols={2}>
+  <Card title="Organization" icon="folder" href="#organization">
+    Structure your docs with folders and intuitive navigation.
+  </Card>
+  <Card title="Collaboration" icon="users" href="#collaboration">
+    Invite teammates and share securely with granular permissions.
+  </Card>
+  <Card title="Version History" icon="git-branch" href="#version-history">
+    Track edits and revert changes effortlessly.
+  </Card>
+  <Card title="Search & Templates" icon="search" href="#search-templates">
+    Find documents fast and start with pre-built templates.
+  </Card>
+</Columns>
+
+## Document Organization and Folders
+
+Organize your documentation into folders for easy navigation. You create nested hierarchies to group related pages, such as `/api/reference` or `/guides/advanced`.
+
+<Steps>
+  <Step title="Create a Folder" icon="folder-plus">
+    Navigate to your workspace root. Click the `New Folder` button and enter a name like `API Docs`.
+  </Step>
+  <Step title="Add Pages" icon="file-plus">
+    Inside the folder, select `New Page`. Name it `Endpoints` and start editing.
+  </Step>
+  <Step title="Rearrange" icon="move">
+    Drag and drop folders or pages to reorder. Nested folders support unlimited depth.
+  </Step>
+</Steps>
+
+| Feature | Limit | Description |
+|---------|-------|-------------|
+| Folders per workspace | Unlimited | Organize without restrictions |
+| Nesting depth | 10 levels | Prevent overly deep structures |
+| Pages per folder | 500 | Scalable for large projects |
+
+<Callout kind="tip">
+  Use descriptive names like `v2.0` for versioned folders to maintain clarity.
+</Callout>
+
+## Collaboration and Sharing Options
+
+Invite team members or share publicly with fine-grained controls. You assign roles like Editor, Viewer, or Admin.
+
+<Tabs>
+  <Tab title="Team Invite" icon="mail">
+    Go to workspace settings. Enter emails and select roles.
+
+````bash
+# Example invite via CLI (if enabled)
+nameless invite --email user@company.com --role editor
+````
+  </Tab>
+  <Tab title="Public Share" icon="globe">
+    Generate a shareable link with view-only access.
+
+    Set expiration dates for temporary shares.
+  </Tab>
+  <Tab title="Embed" icon="code">
+    Copy embed code for your site.
+
+````html
+<iframe src="https://docs.nameless.com/w/your-workspace/embed" width="100%" height="600"></iframe>
+````
+  </Tab>
+</Tabs>
+
+## Version History and Editing Tools
+
+Every edit creates a snapshot. You view diffs, restore versions, or compare changes side-by-side.
+
+<Expandable title="Restore a Version" default-open="true">
+  1. Open page history via the clock icon.
+  2. Select a version timestamp.
+  3. Click `Restore` to revert.
+
+  Rich text editor supports markdown, tables, and embeds. Real-time previews ensure accuracy.
+</Expandable>
+
+<Callout kind="alert">
+  Avoid force-pushing changes in shared workspaces to prevent overwriting collaborator edits.
+</Callout>
+
+## Search Functionality and Templates
+
+Search across your entire workspace with full-text indexing. Filter by folder, tag, or date.
+
+Use templates to bootstrap new pages quickly.
+
+<CodeGroup tabs="API Template,Guide Template">
+  ```markdown
+  # API Endpoint
+
+  ## Parameters
+
+  <ParamField path="id" param-type="string" required="true">
+    Resource ID.
+  </ParamField>
+
+  ## Response
+
+  <ResponseField name="data" field-type="object">
+    Payload.
+  </ResponseField>
+  ```
+  ```markdown
+  # User Guide
+
+  ## Prerequisites
+
+  - Node.js `{>=18}`
+
+  ## Steps
+
+  1. Install dependencies
+  2. Configure environment
+  ```
+</CodeGroup>
+
+```mermaid
+graph TD
+    A[User Query] --> B[Index Search]
+    B --> C[Filter Results]
+    C --> D[Display Matches]
+```
+
+These features work together to keep your documentation maintainable and accessible. Start by organizing your first folder today.
